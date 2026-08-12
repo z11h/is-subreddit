@@ -1,3 +1,5 @@
+
+
 # is-subreddit
 :aerial_tramway: a small npm module that tell you if a subreddit exists
 
@@ -11,10 +13,10 @@ $ npm install --save is-subreddit
 ```javascript
 import doesSubredditExist from 'is-subreddit'
 
-doesSubredditExist('xboxone');
+await doesSubredditExist('xboxone');
 //=> true
 
-doesSubredditExist('ThisIsDefNotASubreddit');
+await doesSubredditExist('ThisIsDefNotASubreddit');
 //=> false
 ```
 
